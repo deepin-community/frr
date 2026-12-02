@@ -1,3 +1,27 @@
+frr (10.3-3+deb13u1) trixie-security; urgency=high
+
+  * Non-maintainer upload by the Security Team.
+  * Backport upstream fixes for several BGP/OSPF parsing vulnerabilities:
+    - CVE-2026-37457: off-by-one out-of-bounds write in the BGP FlowSpec
+      operator decoder (bgp_flowspec_op_decode).
+    - CVE-2026-28532: out-of-bounds read in OSPF TE/SR Opaque LSA TLV parsing
+      caused by a truncated uint16_t length accumulator.
+    - CVE-2026-5107: missing length validation when parsing EVPN Type-2/3/4
+      and ENCAP/VNC NLRIs.
+    - CVE-2026-37458: missing martian next-hop validation in MP_REACH_NLRI.
+    - CVE-2025-61099, CVE-2025-61100, CVE-2025-61101, CVE-2025-61102,
+      CVE-2025-61103, CVE-2025-61104, CVE-2025-61105, CVE-2025-61106,
+      CVE-2025-61107: NULL pointer dereference in ospfd when dumping Opaque
+      LSAs while OSPF packet debugging is enabled.
+
+ -- Aron Xu <aron@debian.org>  Tue, 02 Jun 2026 15:30:27 +0800
+
+frr (10.3-3) sid; urgency=medium
+
+  * Simplifying watch file.
+
+ -- Daniel Baumann <daniel@debian.org>  Fri, 02 May 2025 04:59:37 +0200
+
 frr (10.3-2) sid; urgency=medium
 
   * Adding patch from upstream to fix FTBFS with tests on s390 and others
