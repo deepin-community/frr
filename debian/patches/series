@@ -1,1 +1,7 @@
 upstream/0001-fix-ftbfs-s390x.patch
+CVE-2026-37457.patch
+CVE-2026-28532.patch
+CVE-2026-5107.patch
+CVE-2026-37458.patch
+CVE-2025-61099_61107.patch
+CVE-2025-61104.patch
